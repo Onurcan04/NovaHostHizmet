@@ -1,0 +1,6 @@
+name: "NovaHost WHMCS"
+description: "NovaHost markasini WHMCS client area ve temel sayfalara tasiyan child theme."
+author: "NovaHost"
+config:
+  parent: twenty-one
+

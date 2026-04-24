@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Domainlerim — NovaHost Paneli</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dash-body">
+  <div class="dash-page">
+    <div class="dash-topbar">
+      <div class="dash-topbar-inner">
+        <div class="dash-user-info">
+          <div class="dash-avatar" style="background:var(--indigo);">O</div>
+          <div>
+            <div class="dash-user-name">Onur Bey</div>
+            <div class="dash-user-email">onur@sirket.com</div>
+          </div>
+        </div>
+        <nav class="dash-nav">
+          <a href="dashboard.html" class="dash-nav-link ">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>Ozet</a>
+          <a href="dashboard-services.html" class="dash-nav-link ">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/></svg>Hizmetlerim</a>
+          <a href="dashboard-domains.html" class="dash-nav-link active">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>Domainlerim</a>
+          <a href="dashboard-invoices.html" class="dash-nav-link ">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>Faturalar</a>
+          <a href="dashboard-tickets.html" class="dash-nav-link ">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Destek</a>
+          <a href="dashboard-settings.html" class="dash-nav-link ">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Ayarlar</a>
+        </nav>
+        <div class="dash-topbar-actions">
+          <a href="hosting.html" class="btn btn-primary btn-sm">+ Yeni Servis</a>
+          <a href="index.html" class="dash-logout-link">Cikis</a>
+        </div>
+      </div>
+    </div>
+    <div class="dash-content">
+      <div class="dash-page-title">
+        <div>
+          <h1>Domainlerim</h1>
+          <p>Kayitli alan adlari ve DNS yonetimi</p>
+        </div>
+        <a href="domain.html" class="btn btn-primary"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="3">
+            <line x1="12" y1="5" x2="12" y2="19" />
+            <line x1="5" y1="12" x2="19" y2="12" />
+          </svg> Yeni Domain Al</a>
+      </div>
+      <div class="dash-table-wrap">
+        <div class="dash-table-head">
+          <h3>Alan Adlari</h3>
+        </div>
+        <table class="dash-table">
+          <thead>
+            <tr>
+              <th>Domain</th>
+              <th>Kayit Tarihi</th>
+              <th>Bitis Tarihi</th>
+              <th>Oto-Yenileme</th>
+              <th>Durum</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>sirketim.com.tr</strong></td>
+              <td>15.03.2025</td>
+              <td>15.03.2026</td>
+              <td><span style="font-size:.8rem;font-weight:700;color:var(--green);">Acik</span></td>
+              <td><span class="status-dot status-active">● Aktif</span></td>
+              <td><a href="#" style="color:var(--blue-500);font-weight:700;font-size:.875rem;">DNS Yonet</a></td>
+            </tr>
+            <tr>
+              <td><strong>sirketim.com</strong></td>
+              <td>20.03.2025</td>
+              <td>20.03.2026</td>
+              <td><span style="font-size:.8rem;font-weight:700;color:var(--amber);">Kapali</span></td>
+              <td><span class="status-dot status-pending">● Yaklasıyor</span></td>
+              <td><a href="#" style="color:var(--blue-500);font-weight:700;font-size:.875rem;">DNS Yonet</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div
+        style="margin-top:2rem;padding:2rem;background:rgba(0,102,255,.04);border:1px dashed var(--blue-500);border-radius:var(--r-xl);text-align:center;">
+        <p style="font-size:.9rem;color:var(--gray-600);">Yeni bir domain aramak ister misiniz?</p>
+        <a href="domain.html" class="btn btn-primary btn-sm" style="margin-top:.75rem;">Domain Sorgula</a>
+      </div>
+    </div>
+  </div>
+<script src="js/dashboard.js"></script>
+<script src="js/components.js"></script>
+</body>
+
+</html>

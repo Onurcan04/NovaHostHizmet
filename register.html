@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kayıt Ol — NovaHost</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-split-page">
+
+  <!-- Home Button -->
+  <a href="index.html" class="auth-floating-home" title="Ana Sayfaya Dön">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+  </a>
+
+  <!-- Left Side: Form -->
+  <main class="auth-main" style="background: #fff;">
+    <div class="auth-form-container">
+      <div style="margin-bottom: 3rem;">
+        <a href="index.html" class="logo" style="margin-bottom: 3rem; display: inline-flex;">
+          <div class="logo-icon">N</div>
+          <span class="logo-text">Nova<b>Host</b></span>
+        </a>
+      </div>
+
+      <div style="margin-bottom: 2.5rem;">
+        <h1 class="auth-title" style="margin-bottom: 0.5rem; text-align: left; font-size: 2rem;">Hesap Oluştur</h1>
+        <p class="auth-subtitle" style="text-align: left; margin-bottom: 0; color: var(--gray-500);">NovaHost ailesine
+          katılmak için formu doldurun.</p>
+      </div>
+
+      <form class="auth-form" action="dashboard.html">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-bottom:1.25rem;">
+          <div class="form-group">
+            <label class="form-label" for="firstname">Ad</label>
+            <input id="firstname" type="text" class="form-input" placeholder="Adınız" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="lastname">Soyad</label>
+            <input id="lastname" type="text" class="form-input" placeholder="Soyadınız" required>
+          </div>
+        </div>
+
+        <div class="form-group" style="margin-bottom:1.25rem;">
+          <label class="form-label" for="reg-email">E-Posta Adresi</label>
+          <input id="reg-email" type="email" class="form-input" placeholder="ornek@sirket.com" required>
+        </div>
+
+        <div class="form-group" style="margin-bottom:1.25rem;">
+          <label class="form-label" for="phone">Telefon Numarası</label>
+          <input id="phone" type="tel" class="form-input" placeholder="0532 000 00 00">
+        </div>
+
+        <div class="form-group" style="margin-bottom:1.5rem;">
+          <label class="form-label" for="reg-password">Şifre</label>
+          <input id="reg-password" type="password" class="form-input" placeholder="En az 8 karakter" required>
+        </div>
+
+        <p style="font-size:0.75rem; color:var(--gray-500); line-height:1.6; margin-bottom:2rem;">
+          Kaydolarak <a href="policies.html" style="color:var(--blue-500); font-weight:700;">Hizmet Sözleşmesi</a> ve <a
+            href="policies.html#kvkk" style="color:var(--blue-500); font-weight:700;">KVKK Aydınlatma Metni</a>'ni kabul
+          etmiş sayılırsınız.
+        </p>
+
+        <button type="submit" class="btn btn-primary"
+          style="width:100%; justify-content:center; padding-top:0.875rem; padding-bottom:0.875rem; margin-bottom:2rem;">
+          Kayıt Ol
+        </button>
+
+        <div class="auth-footer" style="text-align:center; padding:0; border:none; background:none;">
+          Zaten hesabınız var mı? <a href="login.html" class="auth-link"
+            style="color: var(--blue-500); font-weight: 700;">Giriş Yap</a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <!-- Right Side: Visual -->
+  <aside class="auth-sidebar">
+    <img
+      src="https://lh3.googleusercontent.com/thFaH_2d2_CcMiHHTQGzK0-lhYgfNMlc8jvw_P-EINaz_RMef49lQD5E8Z6ibXRc6ItvLOpPV_rBvUCgm5cGojCvDR3robh_qDGGu4fbUriCdWvMKl1uu96mUSDt1nYbW1fBFBLPSQG2rq1mpQ"
+      alt="Cloud" class="auth-sidebar-img">
+    <div class="auth-sidebar-content">
+      <h2 class="auth-sidebar-title">Geleceğin<br>Altyapısı.</h2>
+      <p class="auth-sidebar-desc">30 saniyede ücretsiz hesabınızı açın ve dijital yolculuğunuza başlayın.</p>
+
+      <div class="auth-sidebar-feat">
+        <div class="auth-feat-item">
+          <div class="auth-feat-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="3">
+              <polyline points="20 6 9 17 4 12" />
+            </svg></div>
+          Ücretsiz Site Taşıma
+        </div>
+        <div class="auth-feat-item">
+          <div class="auth-feat-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="3">
+              <polyline points="20 6 9 17 4 12" />
+            </svg></div>
+          %100 Para İade Garantisi
+        </div>
+      </div>
+    </div>
+
+    <div style="position: relative; z-index: 2; font-size: 0.8rem; color: rgba(255,255,255,0.5);">
+      © 2026 NovaHost Teknoloji A.Ş.
+    </div>
+  </aside>
+
+  <script src="js/components.js"></script>
+  <script>
+    document.querySelector('.auth-form').addEventListener('submit', function(e) {
+      localStorage.setItem('isLoggedIn', 'true');
+    });
+  </script>
+</body>
+
+</html>

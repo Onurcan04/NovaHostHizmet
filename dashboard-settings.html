@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Hesap Ayarları — NovaHost Paneli</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dash-body">
+<div class="dash-page">
+
+  <!-- TOP NAV -->
+  <div class="dash-topbar">
+    <div class="dash-topbar-inner">
+      <div class="dash-user-info">
+        <div class="dash-avatar" style="background:var(--indigo);">O</div>
+        <div>
+          <div class="dash-user-name">Onur Bey</div>
+          <div class="dash-user-email">onur@sirket.com</div>
+        </div>
+      </div>
+      <nav class="dash-nav">
+        <a href="dashboard.html" class="dash-nav-link">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>Özet
+        </a>
+        <a href="dashboard-services.html" class="dash-nav-link">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/></svg>Hizmetlerim
+        </a>
+        <a href="dashboard-domains.html" class="dash-nav-link">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>Domainlerim
+        </a>
+        <a href="dashboard-invoices.html" class="dash-nav-link">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>Faturalar
+        </a>
+        <a href="dashboard-tickets.html" class="dash-nav-link">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Destek
+        </a>
+        <a href="dashboard-settings.html" class="dash-nav-link active">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Ayarlar
+        </a>
+      </nav>
+      <div class="dash-topbar-actions">
+        <a href="hosting.html" class="btn btn-primary btn-sm">+ Yeni Servis</a>
+        <a href="index.html" class="dash-logout-link">Çıkış</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="dash-content">
+    <div class="dash-page-header">
+      <h1>Hesap Ayarları</h1>
+      <p>Kişisel bilgilerinizi ve güvenlik tercihlerinizi yönetin.</p>
+    </div>
+
+    <div class="settings-layout">
+
+      <!-- SIDEBAR -->
+      <aside class="settings-sidebar">
+        <a href="#kisisel" class="settings-nav-link active" data-section="kisisel">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          Kişisel Bilgiler
+        </a>
+        <a href="#sifre" class="settings-nav-link" data-section="sifre">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          Güvenlik & Şifre
+        </a>
+        <a href="#bildirim" class="settings-nav-link" data-section="bildirim">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          Bildirim Tercihleri
+        </a>
+        <a href="#fatura" class="settings-nav-link" data-section="fatura">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+          Fatura Bilgileri
+        </a>
+        <div class="settings-nav-divider"></div>
+        <a href="#tehlike" class="settings-nav-link danger" data-section="tehlike">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          Tehlike Bölgesi
+        </a>
+      </aside>
+
+      <!-- SECTIONS -->
+      <div class="settings-sections">
+
+        <!-- Kişisel Bilgiler -->
+        <div class="settings-card" id="kisisel">
+          <div class="settings-card-header">
+            <div class="settings-card-icon" style="background:rgba(99,102,241,.1);color:var(--indigo);">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div>
+              <h3 class="settings-card-title">Kişisel Bilgiler</h3>
+              <p class="settings-card-desc">Ad, soyad ve iletişim bilgilerinizi güncelleyin.</p>
+            </div>
+          </div>
+          <div class="settings-card-body">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label class="form-label">Ad</label>
+                <input type="text" class="form-input" id="firstName" value="Onur" placeholder="Adınız">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Soyad</label>
+                <input type="text" class="form-input" id="lastName" value="Bey" placeholder="Soyadınız">
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">E-Posta Adresi</label>
+              <input type="email" class="form-input" id="email" value="onur@sirket.com" placeholder="eposta@domain.com">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Telefon Numarası</label>
+              <input type="tel" class="form-input" id="phone" value="0532 000 00 00" placeholder="0500 000 00 00">
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label class="form-label">Şirket Adı</label>
+                <input type="text" class="form-input" id="company" value="Sirketim A.Ş." placeholder="Şirket adı (opsiyonel)">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Vergi Numarası</label>
+                <input type="text" class="form-input" id="taxNo" placeholder="1234567890">
+              </div>
+            </div>
+            <div class="settings-card-footer">
+              <button class="btn btn-primary" id="saveProfileBtn" onclick="Dashboard.saveProfile()">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Değişiklikleri Kaydet
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Güvenlik & Şifre -->
+        <div class="settings-card" id="sifre">
+          <div class="settings-card-header">
+            <div class="settings-card-icon" style="background:rgba(16,185,129,.1);color:var(--green);">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <div>
+              <h3 class="settings-card-title">Güvenlik & Şifre</h3>
+              <p class="settings-card-desc">Hesap güvenliğinizi artırmak için şifrenizi düzenli olarak değiştirin.</p>
+            </div>
+          </div>
+          <div class="settings-card-body">
+            <div class="form-group">
+              <label class="form-label">Mevcut Şifre</label>
+              <div class="input-with-toggle">
+                <input type="password" class="form-input" id="currentPass" placeholder="••••••••">
+                <button class="input-toggle-btn" onclick="Dashboard.togglePassword('currentPass', this)" type="button">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label class="form-label">Yeni Şifre</label>
+                <div class="input-with-toggle">
+                  <input type="password" class="form-input" id="newPass" placeholder="En az 8 karakter" oninput="Dashboard.checkPasswordStrength(this.value)">
+                  <button class="input-toggle-btn" onclick="Dashboard.togglePassword('newPass', this)" type="button">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                  </button>
+                </div>
+                <div class="password-strength" id="passwordStrength" style="display:none;">
+                  <div class="strength-bar"><div class="strength-fill" id="strengthFill"></div></div>
+                  <span class="strength-label" id="strengthLabel"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Yeni Şifre (Tekrar)</label>
+                <div class="input-with-toggle">
+                  <input type="password" class="form-input" id="newPassConfirm" placeholder="Tekrar girin">
+                  <button class="input-toggle-btn" onclick="Dashboard.togglePassword('newPassConfirm', this)" type="button">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="settings-card-footer">
+              <button class="btn btn-primary" onclick="Dashboard.changePassword()">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                Şifremi Güncelle
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bildirim Tercihleri -->
+        <div class="settings-card" id="bildirim">
+          <div class="settings-card-header">
+            <div class="settings-card-icon" style="background:rgba(251,191,36,.1);color:var(--amber);">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+            </div>
+            <div>
+              <h3 class="settings-card-title">Bildirim Tercihleri</h3>
+              <p class="settings-card-desc">Hangi durumlarda size e-posta gönderileceğini seçin.</p>
+            </div>
+          </div>
+          <div class="settings-card-body">
+            <div class="notif-list">
+              <label class="notif-row">
+                <div class="notif-info">
+                  <div class="notif-title">Fatura ve Ödeme Bildirimleri</div>
+                  <div class="notif-desc">Yeni fatura oluşturulduğunda ve ödeme onaylandığında e-posta al.</div>
+                </div>
+                <div class="toggle-switch">
+                  <input type="checkbox" id="notif1" checked>
+                  <span class="toggle-slider"></span>
+                </div>
+              </label>
+              <label class="notif-row">
+                <div class="notif-info">
+                  <div class="notif-title">Servis Yenileme Hatırlatıcıları</div>
+                  <div class="notif-desc">Hizmet bitiş tarihinden 30, 15 ve 3 gün önce uyarı mesajı gönder.</div>
+                </div>
+                <div class="toggle-switch">
+                  <input type="checkbox" id="notif2" checked>
+                  <span class="toggle-slider"></span>
+                </div>
+              </label>
+              <label class="notif-row">
+                <div class="notif-info">
+                  <div class="notif-title">Teknik Bakım Bildirimleri</div>
+                  <div class="notif-desc">Planlı bakım ve olası kesintiler hakkında önceden bilgilendir.</div>
+                </div>
+                <div class="toggle-switch">
+                  <input type="checkbox" id="notif3" checked>
+                  <span class="toggle-slider"></span>
+                </div>
+              </label>
+              <label class="notif-row" style="border-bottom:none;">
+                <div class="notif-info">
+                  <div class="notif-title">Promosyon ve Kampanyalar</div>
+                  <div class="notif-desc">Özel indirimler ve yeni özelliklerden anında haberdar ol.</div>
+                </div>
+                <div class="toggle-switch">
+                  <input type="checkbox" id="notif4">
+                  <span class="toggle-slider"></span>
+                </div>
+              </label>
+            </div>
+            <div class="settings-card-footer">
+              <button class="btn btn-primary" onclick="Dashboard.saveNotifications()">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Tercihleri Kaydet
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fatura Bilgileri -->
+        <div class="settings-card" id="fatura">
+          <div class="settings-card-header">
+            <div class="settings-card-icon" style="background:rgba(59,130,246,.1);color:var(--blue-500);">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+            </div>
+            <div>
+              <h3 class="settings-card-title">Fatura Bilgileri</h3>
+              <p class="settings-card-desc">Resmi faturalarınıza yansıyacak ticari bilgileriniz.</p>
+            </div>
+          </div>
+          <div class="settings-card-body">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label class="form-label">Fatura Türü</label>
+                <select class="form-input" id="invoiceType">
+                  <option value="bireysel">Bireysel</option>
+                  <option value="kurumsal" selected>Kurumsal</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Vergi Dairesi</label>
+                <input type="text" class="form-input" id="taxOffice" value="Kadıköy" placeholder="Vergi dairesi adı">
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Fatura Adresi</label>
+              <textarea class="form-input" id="invoiceAddress" rows="3" placeholder="Tam adres bilgisi">Örnek Mah. Örnek Cad. No:1 Kadıköy/İstanbul</textarea>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label class="form-label">İl</label>
+                <input type="text" class="form-input" id="city" value="İstanbul">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Posta Kodu</label>
+                <input type="text" class="form-input" id="zipCode" value="34710">
+              </div>
+            </div>
+            <div class="settings-card-footer">
+              <button class="btn btn-primary" onclick="Dashboard.saveBilling()">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Fatura Bilgilerini Kaydet
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tehlike Bölgesi -->
+        <div class="settings-card danger-card" id="tehlike">
+          <div class="settings-card-header">
+            <div class="settings-card-icon" style="background:rgba(239,68,68,.1);color:var(--danger);">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            </div>
+            <div>
+              <h3 class="settings-card-title" style="color:var(--danger);">Tehlike Bölgesi</h3>
+              <p class="settings-card-desc">Bu işlemler geri alınamaz, lütfen dikkatli olun.</p>
+            </div>
+          </div>
+          <div class="settings-card-body">
+            <div class="danger-row">
+              <div>
+                <div class="danger-row-title">Hesabı Kalıcı Olarak Sil</div>
+                <div class="danger-row-desc">Hesabınız, aktif servisleriniz ve tüm geçmiş verileriniz kalıcı olarak silinir. Bu işlem geri döndürülemez.</div>
+              </div>
+              <button class="btn btn-danger" onclick="Dashboard.deleteAccount()">Hesabı Kapat</button>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /settings-sections -->
+    </div><!-- /settings-layout -->
+  </div><!-- /dash-content -->
+
+  <!-- Toast notification -->
+  <div class="dash-toast" id="dashToast"></div>
+
+</div><!-- /dash-page -->
+
+<script src="js/dashboard.js"></script>
+<script src="js/components.js"></script>
+</body>
+</html>

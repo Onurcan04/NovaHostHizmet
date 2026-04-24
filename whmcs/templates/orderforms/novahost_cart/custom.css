@@ -1,0 +1,126 @@
+@import url("../../novahost/css/novahost-base.css");
+
+#order-standard_cart.nh-order-shell {
+  padding: var(--sp-12) 0 var(--sp-20);
+}
+
+.nh-order-intro {
+  max-width: 760px;
+  margin: 0 auto var(--sp-10);
+  text-align: center;
+}
+
+.nh-order-toolbar {
+  margin-bottom: var(--sp-8);
+}
+
+.nh-order-grid {
+  align-items: stretch;
+}
+
+.nh-order-grid .pricing-card {
+  height: 100%;
+}
+
+#order-standard_cart .cart-body,
+#order-standard_cart .secondary-cart-body {
+  width: 100%;
+  max-width: 100%;
+}
+
+#order-standard_cart .cart-sidebar {
+  display: none;
+}
+
+#order-standard_cart .header-lined h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  color: var(--gray-900);
+}
+
+#order-standard_cart .header-lined p {
+  color: var(--gray-500);
+}
+
+#order-standard_cart .view-cart-tabs,
+#order-standard_cart .view-cart-items,
+#order-standard_cart .order-summary,
+#order-standard_cart .sub-heading {
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-sm);
+}
+
+#order-standard_cart .view-cart-tabs {
+  padding: 0.5rem;
+  margin-bottom: var(--sp-6);
+}
+
+#order-standard_cart .view-cart-tabs .nav-link {
+  border-radius: var(--r-full);
+  color: var(--gray-500);
+  font-weight: 700;
+}
+
+#order-standard_cart .view-cart-tabs .nav-link.active {
+  background: rgba(0, 102, 255, 0.08);
+  color: var(--blue-500);
+}
+
+#order-standard_cart .view-cart-items-header {
+  background: transparent;
+  border-bottom: 1px solid var(--gray-200);
+  padding: 1rem 1.25rem;
+  color: var(--gray-500);
+  font-weight: 700;
+}
+
+#order-standard_cart .item {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+#order-standard_cart .item:last-child {
+  border-bottom: 0;
+}
+
+#order-standard_cart .item-title {
+  color: var(--gray-900);
+  font-weight: 800;
+}
+
+#order-standard_cart .item-group,
+#order-standard_cart .item-domain,
+#order-standard_cart .cycle,
+#order-standard_cart .renewal {
+  color: var(--gray-500);
+}
+
+#order-standard_cart .item-price span:first-child {
+  color: var(--gray-900);
+  font-weight: 800;
+}
+
+#order-standard_cart .summary-container {
+  background: var(--white);
+}
+
+#order-standard_cart .order-summary .btn,
+#order-standard_cart .empty-cart .btn {
+  border-radius: var(--r-full);
+  font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+  .nh-order-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .nh-order-grid {
+    grid-template-columns: 1fr;
+  }
+}

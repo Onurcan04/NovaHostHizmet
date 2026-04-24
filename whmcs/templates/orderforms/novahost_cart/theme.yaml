@@ -1,0 +1,10 @@
+name: "NovaHost Cart"
+description: "NovaHost marka dili ile tasarlanmis standard_cart child template."
+author: "NovaHost"
+config:
+  parent: standard_cart
+dependencies:
+  bootstrap: 3||4
+  jquery: 1.12
+  fontawesome: 5
+

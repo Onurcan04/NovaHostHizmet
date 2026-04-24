@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Yeni Destek Bileti — NovaHost Paneli</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dash-body">
+  <div class="dash-page">
+    <div class="dash-topbar">
+      <div class="dash-topbar-inner">
+        <div class="dash-user-info">
+          <div class="dash-avatar" style="background:var(--indigo);">O</div>
+          <div>
+            <div class="dash-user-name">Onur Bey</div>
+            <div class="dash-user-email">onur@sirket.com</div>
+          </div>
+        </div>
+        <nav class="dash-nav">
+          <a href="dashboard.html" class="dash-nav-link ">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>Ozet</a>
+          <a href="dashboard-services.html" class="dash-nav-link ">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/></svg>Hizmetlerim</a>
+          <a href="dashboard-domains.html" class="dash-nav-link ">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>Domainlerim</a>
+          <a href="dashboard-invoices.html" class="dash-nav-link ">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>Faturalar</a>
+          <a href="dashboard-tickets.html" class="dash-nav-link active">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Destek</a>
+          <a href="dashboard-settings.html" class="dash-nav-link ">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Ayarlar</a>
+        </nav>
+        <div class="dash-topbar-actions">
+          <a href="hosting.html" class="btn btn-primary btn-sm">+ Yeni Servis</a>
+          <a href="index.html" class="dash-logout-link">Cikis</a>
+        </div>
+      </div>
+    </div>
+    <div class="dash-content" style="max-width:760px;">
+      <div class="dash-page-title">
+        <div>
+          <a href="dashboard-tickets.html"
+            style="display:inline-flex;align-items:center;gap:.4rem;font-size:.85rem;font-weight:700;color:var(--blue-500);margin-bottom:.75rem;">&#8592;
+            Biletlerime Don</a>
+          <h1>Yeni Destek Bileti</h1>
+          <p>Ortalama yanit suremiz 3 dakikadir. 7/24 Turkce destek ekibimiz bekliyor.</p>
+        </div>
+      </div>
+
+      <div class="settings-section">
+        <div class="settings-section-head">
+          <h4>Bilet Bilgileri</h4>
+          <p>Sorununuzu detayli aciklayin, daha hizli cozum alin.</p>
+        </div>
+        <div class="settings-section-body">
+          <div class="form-group">
+            <label class="form-label">Ilgili Hizmet</label>
+            <select class="form-input">
+              <option>Genel Bilgi</option>
+              <option>NovaCloud Core V2 (VDS)</option>
+              <option>Linux Pro Hosting</option>
+              <option>E-Posta Premium</option>
+              <option>sirketim.com.tr (Domain)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Kategori</label>
+            <select class="form-input">
+              <option>Teknik Destek</option>
+              <option>Faturalama / Odeme</option>
+              <option>Hesap Yonetimi</option>
+              <option>Domain Islemleri</option>
+              <option>Satıs / On Bilgi</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Oncelik</label>
+            <select class="form-input">
+              <option>Normal</option>
+              <option>Yuksek</option>
+              <option>Kritik (Servis Kesintisi)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Konu</label>
+            <input type="text" class="form-input" placeholder="Kisa ve aciklayici bir baslik yazin">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Mesajiniz</label>
+            <textarea class="form-input" rows="7"
+              placeholder="Sorununuzu adim adim aciklayin. Hata mesajlari, ekran goruntuleri veya log bilgilerini ekleyin."></textarea>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Dosya Ekle (Opsiyonel)</label>
+            <input type="file" class="form-input" style="padding:.75rem;">
+          </div>
+          <div style="display:flex;gap:1rem;padding-top:.5rem;">
+            <button class="btn btn-primary" onclick="alert('Biletiniz olusturuldu! Bilet No: #4822')">Bileti
+              Gonder</button>
+            <a href="dashboard-tickets.html" class="btn btn-outline">Iptal</a>
+          </div>
+        </div>
+      </div>
+
+      <div
+        style="background:rgba(0,102,255,.04);border:1px solid rgba(0,102,255,.12);border-radius:var(--r-xl);padding:1.5rem;display:flex;gap:1rem;align-items:flex-start;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-500)" stroke-width="2.5"
+          style="flex-shrink:0;margin-top:2px;">
+          <circle cx="12" cy="12" r="10" />
+          <line x1="12" y1="8" x2="12" y2="12" />
+          <line x1="12" y1="16" x2="12.01" y2="16" />
+        </svg>
+        <div><strong style="font-size:.875rem;">Acil durumlar icin:</strong>
+          <p style="font-size:.85rem;color:var(--gray-600);margin-top:.25rem;">Servis kesintisi veya kritik sorunlar
+            icin <strong>0850 123 45 67</strong> numaramizi arayabilirsiniz. 7/24 NOC ekibimiz hizmetinizde.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+<script src="js/dashboard.js"></script>
+<script src="js/components.js"></script>
+</body>
+
+</html>

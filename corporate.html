@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hakkımızda — NovaHost</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .val-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .val-card {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--r-xl);
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      transition: all 0.25s;
+    }
+
+    .val-card:hover {
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-4px);
+    }
+
+    @media(max-width:1024px) {
+      .val-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media(max-width:640px) {
+      .val-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+
+    <!-- Hero -->
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="label-dark" style="margin-bottom:1.5rem;">Biz Kimiz</span>
+        <h1 class="page-hero-title">Geleceğin Altyapısını<br>Bugün İnşa Ediyoruz</h1>
+        <p class="page-hero-desc">NovaHost, Türkiye'nin dijital dönüşümünde işletmelerin en güvenilir teknoloji
+          ortağıdır.</p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section">
+      <div class="container">
+        <div class="infra-grid">
+          <div style="display:flex; flex-direction:column; gap:1.5rem;">
+            <span class="label-text">Vizyonumuz</span>
+            <h2 class="section-title" style="max-width:460px;">Kesintisiz performans ve maksimum güven</h2>
+            <p class="section-desc">NovaHost olarak, 20 yılı aşkın sektörel tecrübemizi modern bulut teknolojileriyle
+              harmanlıyoruz. Gebze Bilişim Vadisi merkezli uzman ekibimizle her ölçekten işletmenin dijital varlığını
+              7/24 koruyoruz.</p>
+            <p class="section-desc">Tier III veri merkezimiz, N+1 yedekli enerji sistemleri, 40 Gbps+ DDoS koruması ve
+              ISO 27001 sertifikasıyla Türkiye'nin en güvenli barındırma altyapısını sunuyoruz.</p>
+          </div>
+          <div class="infra-img-wrap">
+            <img src="https://www.ecode.com.tr/content/ecode/uploads/hizmetler/sunucu_hizmeti.jpg" alt="NovaHost Ofis"
+              loading="lazy">
+            <div class="infra-status">
+              <div class="infra-status-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                </svg>
+              </div>
+              <div>
+                <h6>Tüm Sistemler Operasyonel</h6>
+                <p>Son 30 Günde %99.99 Uptime</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values -->
+    <section class="section section-gray" id="degerlerimiz">
+      <div class="container">
+        <div style="text-align:center; margin-bottom:3.5rem;">
+          <span class="label-text" style="margin-bottom:1rem;">Neden NovaHost</span>
+          <h2 class="section-title">Değerlerimiz</h2>
+        </div>
+        <div class="val-grid">
+          <div class="val-card">
+            <div class="icon-box icon-box-md ib-indigo">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <h4 style="font-size:1.0625rem;">%100 Güvenlik</h4>
+            <p style="font-size:0.875rem; color:var(--gray-500);">ISO 27001 standartları ve çok katmanlı güvenlik
+              duvarları ile verileriniz her zaman koruma altında.</p>
+          </div>
+          <div class="val-card">
+            <div class="icon-box icon-box-md ib-cyan">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+            </div>
+            <h4 style="font-size:1.0625rem;">Global Erişim</h4>
+            <p style="font-size:0.875rem; color:var(--gray-500);">CDN ağları ve multi-lokasyon altyapı sayesinde düşük
+              gecikme süresi ve global erişilebilirlik.</p>
+          </div>
+          <div class="val-card">
+            <div class="icon-box icon-box-md ib-green">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+            </div>
+            <h4 style="font-size:1.0625rem;">SLA Garantisi</h4>
+            <p style="font-size:0.875rem; color:var(--gray-500);">%99.9 uptime SLA garantisi. Kesinti yaşarsanız
+              sözleşme kapsamında hizmet kredisi alırsınız.</p>
+          </div>
+          <div class="val-card">
+            <div class="icon-box icon-box-md ib-orange">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+            </div>
+            <h4 style="font-size:1.0625rem;">Yüksek Performans</h4>
+            <p style="font-size:0.875rem; color:var(--gray-500);">NVMe SSD, LiteSpeed ve optimize altyapı ile
+              projeleriniz gecikme olmadan çalışır.</p>
+          </div>
+          <div class="val-card">
+            <div class="icon-box icon-box-md ib-violet">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M3 18v-6a9 9 0 0 1 18 0v6" />
+                <path
+                  d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" />
+              </svg>
+            </div>
+            <h4 style="font-size:1.0625rem;">7/24 Destek</h4>
+            <p style="font-size:0.875rem; color:var(--gray-500);">Uzman Türkçe teknik destek ekibimiz her an yanınızda.
+              Ortalama yanıt süresi: 3 dakika.</p>
+          </div>
+          <div class="val-card">
+            <div class="icon-box icon-box-md ib-rose">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <h4 style="font-size:1.0625rem;">Müşteri Odaklı</h4>
+            <p style="font-size:0.875rem; color:var(--gray-500);">100K+ müşteriden 4.9/5 puan aldık. Müşteri memnuniyeti
+              şirketimizin önceliğidir.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infrastructure -->
+    <section class="section" id="altyapi">
+      <div class="container">
+        <div class="infra-grid">
+          <div class="infra-img-wrap">
+            <img
+              src="https://www.teknotel.com/blog/wp-content/uploads/2018/11/firmalar-ve-sunucu-barindirma-hizmeti-1080x720.jpg"
+              alt="Veri Merkezi" loading="lazy">
+            <div class="infra-status">
+              <div class="infra-status-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+              </div>
+              <div>
+                <h6>Tier III Veri Merkezi</h6>
+                <p>Tüm sistemler operasyonel · 99.998% Uptime</p>
+              </div>
+            </div>
+          </div>
+          <div class="infra-content">
+            <span class="label-text">Altyapımız</span>
+            <h2 class="section-title" style="max-width:440px;">Tier III standartlarında veri merkezi</h2>
+            <p class="section-desc">Tüm donanımlarımız, N+1 yedekli enerji ve CRAC iklimlendirme sistemleri ile Gebze
+              lokasyonumuzda barındırılmaktadır.</p>
+            <div class="check-grid">
+              <div class="check-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>Tam yedekli %99.9 Uptime altyapısı</div>
+              <div class="check-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>7/24 NOC operasyon merkezi</div>
+              <div class="check-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>40 Gbps+ DDoS koruması</div>
+              <div class="check-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>Felaket kurtarma planlaması</div>
+              <div class="check-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>ISO 27001 sertifikalı güvenlik</div>
+              <div class="check-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>Çok katmanlı fiziksel güvenlik</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="cta-inner">
+        <h2 class="cta-title">Projelerinizi güvende tutmaya hazır mısınız?</h2>
+        <p class="cta-desc">Hemen ücretsiz bir hesap açın, ihtiyacınıza uygun paketi seçin.</p>
+        <div class="cta-btns">
+          <a href="register.html" class="btn btn-white btn-lg">Hemen Başla →</a>
+          <a href="contact.html" class="btn btn-outline-white btn-lg">İletişime Geç</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <script src="js/components.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
