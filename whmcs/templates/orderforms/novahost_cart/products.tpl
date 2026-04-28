@@ -9,7 +9,7 @@
             {elseif $productGroup.name}
                 {$productGroup.name}
             {else}
-                NovaHost Paketleri
+                icroHOST Paketleri
             {/if}
         </h1>
         <p class="section-desc">
@@ -42,7 +42,7 @@
                     {if $product.stockControlEnabled}
                         {$product.qty} {$LANG.orderavailable}
                     {else}
-                        NovaHost Paketi
+                        icroHOST Paketi
                     {/if}
                 </div>
 
@@ -100,4 +100,3 @@
 </div>
 
 {include file="orderforms/standard_cart/recommendations-modal.tpl"}
-

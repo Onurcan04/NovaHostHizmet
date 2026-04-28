@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Faturalar — icroHOST Paneli</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dash-body">
+  <div class="dash-page">
+    <div class="dash-topbar">
+      <div class="dash-topbar-inner">
+        <div class="dash-user-info">
+          <div class="dash-avatar" style="background:var(--indigo);">O</div>
+          <div>
+            <div class="dash-user-name">Onur Bey</div>
+            <div class="dash-user-email">onur@sirket.com</div>
+          </div>
+        </div>
+        <nav class="dash-nav">
+          <a href="dashboard.html" class="dash-nav-link ">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>Ozet</a>
+          <a href="dashboard-services.html" class="dash-nav-link ">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/></svg>Hizmetlerim</a>
+          <a href="dashboard-domains.html" class="dash-nav-link ">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>Domainlerim</a>
+          <a href="dashboard-invoices.html" class="dash-nav-link active">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>Faturalar</a>
+          <a href="dashboard-tickets.html" class="dash-nav-link ">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Destek</a>
+          <a href="dashboard-settings.html" class="dash-nav-link ">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Ayarlar</a>
+        </nav>
+        <div class="dash-topbar-actions">
+          <a href="hosting.html" class="btn btn-primary btn-sm">+ Yeni Servis</a>
+          <a href="index.html" class="dash-logout-link">Cikis</a>
+        </div>
+      </div>
+    </div>
+    <div class="dash-content">
+      <div class="dash-page-title">
+        <div>
+          <h1>Faturalarim</h1>
+          <p>Gecmis odemeler ve bekleyen faturalar</p>
+        </div>
+      </div>
+      <div class="dash-stats" style="grid-template-columns:repeat(3,1fr);">
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon" style="background:var(--green);"><svg width="20" height="20" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2.5">
+              <polyline points="20 6 9 17 4 12" />
+            </svg></div>
+          <div class="dash-stat-info">
+            <div class="dash-stat-label">Odenen</div>
+            <div class="dash-stat-value">₺4.872</div>
+            <div class="dash-stat-sub">Toplam 2026</div>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon" style="background:var(--amber);"><svg width="20" height="20" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2.5">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="12" y1="8" x2="12" y2="12" />
+              <line x1="12" y1="16" x2="12.01" y2="16" />
+            </svg></div>
+          <div class="dash-stat-info">
+            <div class="dash-stat-label">Bekleyen</div>
+            <div class="dash-stat-value">₺0</div>
+            <div class="dash-stat-sub">Tum odemeler guncelde</div>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon" style="background:var(--indigo);"><svg width="20" height="20" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2.5">
+              <rect x="1" y="4" width="22" height="16" rx="2" />
+              <line x1="1" y1="10" x2="23" y2="10" />
+            </svg></div>
+          <div class="dash-stat-info">
+            <div class="dash-stat-label">Toplam Fatura</div>
+            <div class="dash-stat-value">6</div>
+            <div class="dash-stat-sub">Son 12 ay</div>
+          </div>
+        </div>
+      </div>
+      <div class="dash-table-wrap">
+        <div class="dash-table-head">
+          <h3>Fatura Gecmisi</h3>
+          <select
+            style="font-size:.8rem;padding:.4rem .75rem;border:1px solid var(--gray-200);border-radius:var(--r-md);background:var(--white);">
+            <option>Tumu</option>
+            <option>2026</option>
+            <option>2025</option>
+          </select>
+        </div>
+        <table class="dash-table">
+          <thead>
+            <tr>
+              <th>Fatura No</th>
+              <th>Hizmet</th>
+              <th>Tutar</th>
+              <th>Tarih</th>
+              <th>Durum</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="font-family:monospace;font-size:.8rem;">#INV-2026-006</td>
+              <td>Linux Pro Hosting (Yillik)</td>
+              <td style="font-weight:700;">₺948</td>
+              <td>01.04.2026</td>
+              <td><span class="status-dot status-active">● Odendi</span></td>
+              <td><a href="#" style="color:var(--blue-500);font-weight:700;font-size:.875rem;">PDF</a></td>
+            </tr>
+            <tr>
+              <td style="font-family:monospace;font-size:.8rem;">#INV-2026-005</td>
+              <td>NovaCloud Core V2 (Aylik)</td>
+              <td style="font-weight:700;">₺379</td>
+              <td>12.03.2026</td>
+              <td><span class="status-dot status-active">● Odendi</span></td>
+              <td><a href="#" style="color:var(--blue-500);font-weight:700;font-size:.875rem;">PDF</a></td>
+            </tr>
+            <tr>
+              <td style="font-family:monospace;font-size:.8rem;">#INV-2026-004</td>
+              <td>E-Posta Premium (Aylik)</td>
+              <td style="font-weight:700;">₺49</td>
+              <td>01.03.2026</td>
+              <td><span class="status-dot status-active">● Odendi</span></td>
+              <td><a href="#" style="color:var(--blue-500);font-weight:700;font-size:.875rem;">PDF</a></td>
+            </tr>
+            <tr>
+              <td style="font-family:monospace;font-size:.8rem;">#INV-2026-003</td>
+              <td>NovaCloud Core V2 (Aylik)</td>
+              <td style="font-weight:700;">₺379</td>
+              <td>12.02.2026</td>
+              <td><span class="status-dot status-active">● Odendi</span></td>
+              <td><a href="#" style="color:var(--blue-500);font-weight:700;font-size:.875rem;">PDF</a></td>
+            </tr>
+            <tr>
+              <td style="font-family:monospace;font-size:.8rem;">#INV-2026-002</td>
+              <td>E-Posta Premium (Aylik)</td>
+              <td style="font-weight:700;">₺49</td>
+              <td>01.02.2026</td>
+              <td><span class="status-dot status-active">● Odendi</span></td>
+              <td><a href="#" style="color:var(--blue-500);font-weight:700;font-size:.875rem;">PDF</a></td>
+            </tr>
+            <tr>
+              <td style="font-family:monospace;font-size:.8rem;">#INV-2026-001</td>
+              <td>NovaCloud Core V2 (Aylik)</td>
+              <td style="font-weight:700;">₺379</td>
+              <td>12.01.2026</td>
+              <td><span class="status-dot status-active">● Odendi</span></td>
+              <td><a href="#" style="color:var(--blue-500);font-weight:700;font-size:.875rem;">PDF</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+<script src="js/dashboard.js"></script>
+<script src="js/components.js"></script>
+</body>
+
+</html>

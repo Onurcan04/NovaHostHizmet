@@ -123,8 +123,8 @@
         <h2 class="cta-title">Kurumsal çözüm mü arıyorsunuz?</h2>
         <p class="cta-desc">İhtiyacınıza uygun altyapıyı birlikte belirleyelim.</p>
         <div class="cta-btns">
-            <a href="/server.html" class="btn btn-white btn-lg">Sunucu Çözümleri</a>
-            <a href="/hosting.html" class="btn btn-outline-white btn-lg">Hosting Paketleri</a>
+            <a href="{$WEB_ROOT}/server.php" class="btn btn-white btn-lg">Sunucu Çözümleri</a>
+            <a href="{$WEB_ROOT}/hosting.php" class="btn btn-outline-white btn-lg">Hosting Paketleri</a>
         </div>
     </div>
 </section>

@@ -54,7 +54,7 @@
         <div class="dash-welcome">
             <div class="dash-welcome-text">
                 <h1>Merhaba, {$nhClientFirstName}! 👋</h1>
-                <p>NovaHost müşteri paneline hoş geldiniz. Hizmetleriniz, faturalarınız ve destek talepleriniz tek yerden yönetilebilir.</p>
+                <p>icroHOST müşteri paneline hoş geldiniz. Hizmetleriniz, faturalarınız ve destek talepleriniz tek yerden yönetilebilir.</p>
             </div>
             <div class="dash-welcome-meta">
                 <span class="dash-welcome-date">

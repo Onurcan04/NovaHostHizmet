@@ -7,26 +7,64 @@
     {include file="$template/includes/head.tpl"}
     {$headoutput}
 </head>
-{assign var=nhHasSidebar value=(!$inShoppingCart && ($primarySidebar->hasChildren() || $secondarySidebar->hasChildren()))}
-{assign var=nhSkipContainer value=($templatefile eq 'homepage' || $templatefile eq 'clientareahome' || $templatefile eq 'contact' || $skipMainBodyContainer)}
-{assign var=nhRenderPageHero value=(!$inShoppingCart && $templatefile ne 'homepage' && $templatefile ne 'clientareahome' && $templatefile ne 'contact')}
+{assign var=nhIsDashboardTemplate value=(
+    $templatefile eq 'clientareahome' ||
+    $templatefile eq 'clientareaproducts' ||
+    $templatefile eq 'clientareaproductdetails' ||
+    $templatefile eq 'clientareaproductaddons' ||
+    $templatefile eq 'clientareacancelrequest' ||
+    $templatefile eq 'upgrade' ||
+    $templatefile eq 'upgradesummary' ||
+    $templatefile eq 'clientareadomains' ||
+    $templatefile eq 'clientareadomaindetails' ||
+    $templatefile eq 'clientareadomainaddons' ||
+    $templatefile eq 'clientareadomaindns' ||
+    $templatefile eq 'clientareadomainemailforwarding' ||
+    $templatefile eq 'clientareadomaingetepp' ||
+    $templatefile eq 'clientareadomaincontactinfo' ||
+    $templatefile eq 'clientareadomainregisterns' ||
+    $templatefile eq 'clientareainvoices' ||
+    $templatefile eq 'viewinvoice' ||
+    $templatefile eq 'clientareaaddfunds' ||
+    $templatefile eq 'clientareamasspay' ||
+    $templatefile eq 'creditcard' ||
+    $templatefile eq 'clientareaquotes' ||
+    $templatefile eq 'viewquote' ||
+    $templatefile eq 'supportticketslist' ||
+    $templatefile eq 'submitticket' ||
+    $templatefile eq 'supportticketsubmit-steptwo' ||
+    $templatefile eq 'viewticket' ||
+    $templatefile eq 'clientareadetails' ||
+    $templatefile eq 'clientareachangepw' ||
+    $templatefile eq 'clientareasecurity' ||
+    $templatefile eq 'clientareaemails' ||
+    $templatefile eq 'viewemail' ||
+    $templatefile eq 'clientareacontacts' ||
+    $templatefile eq 'clientareacreditcard' ||
+    $templatefile eq 'clientareapaymentmethods' ||
+    $templatefile eq 'clientareapaymentmethod' ||
+    $templatefile eq 'affiliates'
+)}
+{assign var=nhIsStaticTemplate value=($templatefile eq 'staticpage')}
+{assign var=nhHasSidebar value=(!$inShoppingCart && !$nhIsDashboardTemplate && !$nhIsStaticTemplate && ($primarySidebar->hasChildren() || $secondarySidebar->hasChildren()))}
+{assign var=nhSkipContainer value=($templatefile eq 'homepage' || $nhIsDashboardTemplate || $nhIsStaticTemplate || $templatefile eq 'contact' || $skipMainBodyContainer)}
+{assign var=nhRenderPageHero value=(!$inShoppingCart && $templatefile ne 'homepage' && !$nhIsDashboardTemplate && !$nhIsStaticTemplate && $templatefile ne 'contact')}
 <body class="novahost-whmcs template-{$templatefile}{if $loggedin} is-loggedin{/if}" data-phone-cc-input="{$phoneNumberInputStyle}">
     {if $captcha}{$captcha->getMarkup()}{/if}
     {$headeroutput}
 
     <header id="site-header" class="site-header">
         <div class="container header-inner">
-            <a href="/index.html" class="logo">
-                <div class="logo-icon">N</div>
-                <span class="logo-text">Nova<b>Host</b></span>
+            <a href="{$WEB_ROOT}/index.php" class="logo" style="display:flex; align-items:center; overflow:visible;">
+                <img src="{$WEB_ROOT}/templates/{$template}/img/logo.png" alt="icroHOST Logo" style="height:200px; width:auto; display:block; margin:-62px 0 -78px 0; max-width:none;">
             </a>
 
-            <nav class="nav-center" aria-label="NovaHost Navigasyon">
-                <div class="nav-item"><a href="/index.html" class="nav-link">Anasayfa</a></div>
-                <div class="nav-item"><a href="/hosting.html" class="nav-link">Hosting</a></div>
-                <div class="nav-item"><a href="/server.html" class="nav-link">Sunucu</a></div>
-                <div class="nav-item"><a href="/domain.html" class="nav-link">Domain</a></div>
-                <div class="nav-item"><a href="/email-services.html" class="nav-link">E-Posta</a></div>
+            <nav class="nav-center" aria-label="icroHOST Navigasyon">
+                <div class="nav-item"><a href="{$WEB_ROOT}/index.php" class="nav-link">Anasayfa</a></div>
+                <div class="nav-item"><a href="{$WEB_ROOT}/hosting.php" class="nav-link">Hosting</a></div>
+                <div class="nav-item"><a href="{$WEB_ROOT}/server.php" class="nav-link">Sunucu</a></div>
+                <div class="nav-item"><a href="{$WEB_ROOT}/domain.php" class="nav-link">Domain</a></div>
+                <div class="nav-item"><a href="{$WEB_ROOT}/email-services.php" class="nav-link">E-Posta</a></div>
                 <div class="nav-item"><a href="{$WEB_ROOT}/contact.php" class="nav-link">İletişim</a></div>
             </nav>
 
@@ -55,9 +93,9 @@
     {if $nhRenderPageHero}
         <section class="page-hero">
             <div class="container page-hero-inner">
-                <span class="label-dark" style="margin-bottom:1.25rem;">NovaHost Client Area</span>
+                <span class="label-dark" style="margin-bottom:1.25rem;">icroHOST Client Area</span>
                 <h1 class="page-hero-title">{$pagetitle}</h1>
-                <p class="page-hero-desc">Sipariş, destek ve müşteri işlemlerinizi NovaHost arayüzü üzerinden güvenle yönetin.</p>
+                <p class="page-hero-desc">Sipariş, destek ve müşteri işlemlerinizi icroHOST arayüzü üzerinden güvenle yönetin.</p>
                 {if $breadcrumb}
                     <div class="nh-breadcrumb">
                         {include file="$template/includes/breadcrumb.tpl"}
@@ -67,7 +105,7 @@
         </section>
     {/if}
 
-    <section id="main-body" class="{if $templatefile eq 'homepage' || $templatefile eq 'contact' || $templatefile eq 'clientareahome'}novahost-main-home{else}novahost-main-inner{/if}">
+    <section id="main-body" class="{if $templatefile eq 'homepage' || $templatefile eq 'contact' || $nhIsDashboardTemplate || $nhIsStaticTemplate}novahost-main-home{else}novahost-main-inner{/if}">
         <div class="{if $nhSkipContainer}nh-fluid{else}container{/if}">
             {if $nhHasSidebar}
                 <div class="row whmcs-layout">
@@ -83,4 +121,3 @@
                     </div>
             {/if}
             <div class="{if $nhHasSidebar}col-lg-8 col-xl-9 {/if}whmcs-primary-content{if !$nhHasSidebar} whmcs-primary-content--full{/if}">
-

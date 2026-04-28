@@ -140,6 +140,72 @@ body.novahost-whmcs .network-issue-alert .alert-link {
   border-color: var(--blue-600);
 }
 
+.nh-page-panel {
+  max-width: 1080px;
+  margin: 0 auto;
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.nh-page-panel-head {
+  padding: 1.75rem 2rem;
+  border-bottom: 1px solid var(--gray-200);
+  background: linear-gradient(180deg, var(--white), var(--gray-50));
+}
+
+.nh-page-panel-head h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--gray-900);
+}
+
+.nh-page-panel-head p {
+  margin: 0;
+  max-width: 720px;
+  color: var(--gray-500);
+  font-size: 0.92rem;
+}
+
+.nh-page-panel-body {
+  padding: 2rem;
+}
+
+.nh-page-panel-body > :last-child,
+.dash-table-wrap > :last-child {
+  margin-bottom: 0;
+}
+
+.dash-table-wrap .dataTables_wrapper,
+.dash-table-wrap .table-container,
+.dash-table-wrap .card,
+.dash-table-wrap .panel {
+  margin-bottom: 0;
+  border: 0;
+  box-shadow: none;
+}
+
+.dash-table-wrap .alert {
+  margin: 1.25rem;
+}
+
+.template-viewinvoice .dash-table-wrap,
+.template-viewticket .dash-table-wrap,
+.template-clientareaproductdetails .dash-table-wrap,
+.template-clientareadomaindetails .dash-table-wrap {
+  padding: 1.25rem;
+}
+
+.template-viewinvoice .dash-table-wrap .alert,
+.template-viewticket .dash-table-wrap .alert,
+.template-clientareaproductdetails .dash-table-wrap .alert,
+.template-clientareadomaindetails .dash-table-wrap .alert {
+  margin: 0 0 1rem;
+}
+
 .onboarding-section {
   position: relative;
   padding: 6rem 0;

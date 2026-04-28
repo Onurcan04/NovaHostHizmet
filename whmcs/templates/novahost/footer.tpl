@@ -60,12 +60,11 @@
             <div class="container">
                 <div class="footer-grid">
                     <div class="footer-brand">
-                        <a href="/index.html" class="logo" style="color:#f1f5f9;">
-                            <div class="logo-icon">N</div>
-                            <span>Nova<b style="color:var(--blue-400);">Host</b></span>
+                        <a href="{$WEB_ROOT}/index.php" class="logo" style="display:block; overflow:hidden; height:80px; color:#f1f5f9;">
+                            <img src="{$WEB_ROOT}/templates/{$template}/img/logo.png" alt="icroHOST Logo" style="height:240px; width:auto; display:block; margin:-77px 0 -93px 0; max-width:none;">
                         </a>
                         <p class="footer-brand-desc">
-                            NovaHost, kurumsal hosting ve sunucu hizmetlerini WHMCS client area deneyimi ile aynı marka dili altında birleştirir.
+                            icroHOST, kurumsal hosting ve sunucu hizmetlerini WHMCS client area deneyimi ile aynı marka dili altında birleştirir.
                         </p>
                         <div class="footer-contacts">
                             <div class="footer-contact-line">
@@ -83,10 +82,10 @@
                     <div class="footer-col">
                         <h5>Platform</h5>
                         <div class="footer-links">
-                            <a href="/hosting.html" class="footer-link">Hosting</a>
-                            <a href="/server.html" class="footer-link">Sunucu</a>
-                            <a href="/domain.html" class="footer-link">Domain</a>
-                            <a href="/email-services.html" class="footer-link">Kurumsal E-Posta</a>
+                            <a href="{$WEB_ROOT}/hosting.php" class="footer-link">Hosting</a>
+                            <a href="{$WEB_ROOT}/server.php" class="footer-link">Sunucu</a>
+                            <a href="{$WEB_ROOT}/domain.php" class="footer-link">Domain</a>
+                            <a href="{$WEB_ROOT}/email-services.php" class="footer-link">Kurumsal E-Posta</a>
                             <a href="{$WEB_ROOT}/cart.php" class="footer-link">Sipariş Ver</a>
                         </div>
                     </div>
@@ -105,11 +104,11 @@
                     <div class="footer-col">
                         <h5>Yasal</h5>
                         <div class="footer-links">
-                            <a href="/corporate.html" class="footer-link">Hakkımızda</a>
-                            <a href="/policies.html" class="footer-link">Hizmet Sözleşmesi</a>
-                            <a href="/policies.html#kvkk" class="footer-link">KVKK</a>
-                            <a href="/policies.html#iade" class="footer-link">İade Politikası</a>
-                            <a href="/contact.html" class="footer-link">Teklif Al</a>
+                            <a href="{$WEB_ROOT}/corporate.php" class="footer-link">Hakkımızda</a>
+                            <a href="{$WEB_ROOT}/policies.php" class="footer-link">Hizmet Sözleşmesi</a>
+                            <a href="{$WEB_ROOT}/policies.php#kvkk" class="footer-link">KVKK</a>
+                            <a href="{$WEB_ROOT}/policies.php#iade" class="footer-link">İade Politikası</a>
+                            <a href="{$WEB_ROOT}/contact.php" class="footer-link">Teklif Al</a>
                         </div>
                     </div>
                 </div>
@@ -120,9 +119,9 @@
             <div class="footer-bottom">
                 <p class="footer-copy">© {$date_year} {$companyname}. Tüm hakları saklıdır.</p>
                 <div class="footer-legal">
-                    <a href="/policies.html" class="footer-link">Gizlilik</a>
-                    <a href="/policies.html#kvkk" class="footer-link">KVKK</a>
-                    <a href="/policies.html#iade" class="footer-link">İade</a>
+                    <a href="{$WEB_ROOT}/policies.php" class="footer-link">Gizlilik</a>
+                    <a href="{$WEB_ROOT}/policies.php#kvkk" class="footer-link">KVKK</a>
+                    <a href="{$WEB_ROOT}/policies.php#iade" class="footer-link">İade</a>
                     <span style="color:var(--dark-border);">|</span>
                     <span style="font-size:0.75rem; font-weight:600; letter-spacing:0.04em; color:var(--text-dark-muted);">VISA · MASTERCARD · AMEX</span>
                 </div>
@@ -222,6 +221,11 @@
 
     {include file="$template/includes/generate-password.tpl"}
     <script src="{assetPath file='js/novahost.js'}?v={$versionHash}"></script>
+    {if $nhStaticPageScripts}
+        {foreach $nhStaticPageScripts as $nhStaticPageScript}
+            <script src="{$WEB_ROOT}/templates/{$template}/js/{$nhStaticPageScript}?v={$versionHash}"></script>
+        {/foreach}
+    {/if}
     {$footeroutput}
 
 </body>

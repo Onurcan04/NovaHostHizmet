@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yasal Sözleşmeler — NovaHost</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .policy-tabs { display:flex; gap:0.5rem; border-bottom:2px solid var(--gray-200); margin-bottom:3rem; flex-wrap:wrap; }
+    .policy-tab { padding:0.75rem 1.5rem; border:none; background:none; font-size:0.9375rem; font-weight:700; color:var(--gray-500); cursor:pointer; border-bottom:3px solid transparent; margin-bottom:-2px; transition:all 0.2s; }
+    .policy-tab.active, .policy-tab:hover { color:var(--blue-500); border-bottom-color:var(--blue-500); }
+    .policy-body { display:none; } .policy-body.active { display:block; }
+    .policy-body h3 { font-size:1.1rem; font-weight:800; margin:2rem 0 0.75rem; }
+    .policy-body h3:first-child { margin-top:0; }
+    .policy-body p { font-size:0.9375rem; color:var(--gray-600); line-height:1.75; margin-bottom:1rem; }
+    .policy-body ul { padding-left:1.5rem; margin-bottom:1rem; }
+    .policy-body ul li { font-size:0.9375rem; color:var(--gray-600); line-height:1.75; list-style:disc; }
+  </style>
+</head>
+<body>
+<main>
+
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <h1 class="page-hero-title">Yasal Sözleşmeler</h1>
+      <p class="page-hero-desc">NovaHost hizmetlerine ilişkin tüm sözleşmeleri ve politikaları bu sayfada bulabilirsiniz.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container-sm">
+
+      <div class="policy-tabs">
+        <button class="policy-tab active" onclick="showTab('hizmet')">Hizmet Sözleşmesi</button>
+        <button class="policy-tab" onclick="showTab('kvkk')" id="kvkk-tab">KVKK Aydınlatma</button>
+        <button class="policy-tab" onclick="showTab('iade')">İade Politikası</button>
+        <button class="policy-tab" onclick="showTab('gizlilik')">Gizlilik Politikası</button>
+      </div>
+
+      <!-- Hizmet Sözleşmesi -->
+      <div id="tab-hizmet" class="policy-body active">
+        <h3>1. Taraflar</h3>
+        <p>Bu sözleşme, NovaHost Teknoloji A.Ş. (bundan böyle "NovaHost" veya "Şirket" olarak anılacaktır) ile hizmetlerimizi kullanan müşteri (bundan böyle "Kullanıcı" olarak anılacaktır) arasında akdedilmiştir.</p>
+
+        <h3>2. Hizmet Kapsamı</h3>
+        <p>NovaHost; web hosting, sunucu kiralama, domain tescili, e-posta barındırma ve ilgili dijital altyapı hizmetlerini sunmaktadır. Hizmet kapsamı satın alınan pakete göre belirlenir.</p>
+
+        <h3>3. Kullanıcı Yükümlülükleri</h3>
+        <ul>
+          <li>Hesap bilgilerinin gizliliğinden kullanıcı sorumludur.</li>
+          <li>Spam göndermek, yasadışı içerik barındırmak ve ağ kaynaklarını kötüye kullanmak yasaktır.</li>
+          <li>Üçüncü taraf haklarını ihlal eden içerik yayınlanamaz.</li>
+          <li>Belirlenen kaynak sınırları içinde kullanım zorunludur.</li>
+        </ul>
+
+        <h3>4. Hizmet Garantisi (SLA)</h3>
+        <p>NovaHost, her ay için %99.9 ağ erişilebilirliği garantisi sunar. Kesinti süresinin SLA'nın altında kalması durumunda müşteriye hizmet kredisi verilir. Bu garanti; planlı bakım süreleri, kullanıcı kaynaklı sorunlar ve mücbir sebepleri kapsamaz.</p>
+
+        <h3>5. Ödeme ve Faturalama</h3>
+        <p>Ödemeler yıllık veya aylık yapılabilir. Faturalar, hizmet bitiş tarihinden 30 gün önce e-posta ile bildirilir. Zamanında ödenmeyen hesaplar askıya alınabilir.</p>
+
+        <h3>6. Sözleşmenin Feshi</h3>
+        <p>Her iki taraf 30 günlük yazılı ihbar süresiyle sözleşmeyi feshedebilir. Kullanım şartları ihlali durumunda NovaHost, sözleşmeyi derhal feshedebilir.</p>
+      </div>
+
+      <!-- KVKK -->
+      <div id="tab-kvkk" class="policy-body">
+        <h3>1. Veri Sorumlusu</h3>
+        <p>6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında veri sorumlusu NovaHost Teknoloji A.Ş.'dir.</p>
+
+        <h3>2. Toplanan Kişisel Veriler</h3>
+        <ul>
+          <li>Ad, soyad, e-posta adresi, telefon numarası</li>
+          <li>Fatura ve ödeme bilgileri</li>
+          <li>Log verileri ve IP adresleri</li>
+          <li>Hizmet kullanım istatistikleri</li>
+        </ul>
+
+        <h3>3. İşleme Amaçları</h3>
+        <p>Kişisel verileriniz; hizmet sağlanması, faturalandırma, yasal yükümlülüklerin yerine getirilmesi ve müşteri desteği amaçlarıyla işlenmektedir.</p>
+
+        <h3>4. Haklarınız</h3>
+        <p>KVKK kapsamında kişisel verilerinize erişme, düzeltme, silme ve itiraz etme haklarına sahipsiniz. Taleplerinizi destek@novahost.com.tr adresine iletebilirsiniz.</p>
+      </div>
+
+      <!-- İade -->
+      <div id="tab-iade" class="policy-body">
+        <h3>30 Günlük Para İade Garantisi</h3>
+        <p>Tüm hosting paketlerinde satın alma tarihinden itibaren 30 gün içinde iade talep edebilirsiniz. İade tutarı, ödeme yönteminize 5-10 iş günü içinde iade edilir.</p>
+
+        <h3>İade Kapsamı Dışı</h3>
+        <ul>
+          <li>Domain tescil ücretleri (tescil tamamlandıktan sonra iade edilmez)</li>
+          <li>SSL sertifikaları</li>
+          <li>Dedicated Server kurulum ücretleri</li>
+          <li>Kullanım şartları ihlali nedeniyle askıya alınan hesaplar</li>
+        </ul>
+
+        <h3>İade Süreci</h3>
+        <p>İade talebinizi destek@novahost.com.tr adresine veya müşteri paneliniz üzerinden iletebilirsiniz. Talebiniz 24 saat içinde değerlendirilir.</p>
+      </div>
+
+      <!-- Gizlilik -->
+      <div id="tab-gizlilik" class="policy-body">
+        <h3>Çerez Politikası</h3>
+        <p>Web sitemiz; oturum yönetimi, analiz ve kişiselleştirilmiş içerik için çerezler kullanmaktadır. Çerez tercihlerinizi tarayıcı ayarlarınızdan yönetebilirsiniz.</p>
+
+        <h3>Üçüncü Taraf Hizmetler</h3>
+        <p>Analiz amaçlı olarak Google Analytics kullanılmaktadır. Bu hizmet, anonim ziyaretçi verilerini toplar. Ödeme işlemleri güvenli üçüncü taraf ödeme altyapısı üzerinden yapılır.</p>
+
+        <h3>Veri Güvenliği</h3>
+        <p>Tüm veriler SSL/TLS ile şifrelenmiş kanallar üzerinden iletilir. Ödeme bilgileri hiçbir şekilde sunucularımızda saklanmaz. Güvenlik açıkları için acil bildirim: guvenlik@novahost.com.tr</p>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<script>
+function showTab(name) {
+  document.querySelectorAll('.policy-tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.policy-body').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + name).classList.add('active');
+  event.target.classList.add('active');
+}
+
+// Handle hash
+if (window.location.hash === '#kvkk') {
+  document.querySelector('[onclick*="kvkk"]').click();
+} else if (window.location.hash === '#iade') {
+  document.querySelector('[onclick*="iade"]').click();
+}
+</script>
+<script src="js/components.js"></script>
+</body>
+</html>

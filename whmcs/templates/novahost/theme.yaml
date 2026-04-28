@@ -1,6 +1,5 @@
-name: "NovaHost WHMCS"
-description: "NovaHost markasini WHMCS client area ve temel sayfalara tasiyan child theme."
-author: "NovaHost"
+name: "icroHOST WHMCS"
+description: "icroHOST markasini WHMCS client area ve temel sayfalara tasiyan child theme."
+author: "icroHOST"
 config:
   parent: twenty-one
-

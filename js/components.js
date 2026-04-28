@@ -68,9 +68,8 @@
       <div class="container header-inner">
 
         <!-- Logo -->
-        <a href="/index.html" class="logo">
-          <div class="logo-icon">N</div>
-          <span class="logo-text">Nova<b>Host</b></span>
+        <a href="/index.html" class="logo" style="display: flex; align-items: center; overflow: visible;">
+          <img src="img/logo.png" alt="icroHOST Logo" style="height: 200px; width: auto; display: block; margin: -62px 0 -78px 0; max-width: none;">
         </a>
 
         <!-- Center Nav -->
@@ -375,9 +374,8 @@
           <div class="footer-grid">
             <!-- Brand -->
             <div class="footer-brand">
-              <a href="/index.html" class="logo" style="color:#f1f5f9;">
-                <div class="logo-icon">N</div>
-                <span>Nova<b style="color:var(--blue-400);">Host</b></span>
+              <a href="/index.html" class="logo" style="margin-bottom: 0.5rem; display: block; overflow: hidden; height: 80px;">
+                <img src="img/logo.png" alt="icroHOST Logo" style="height: 240px; width: auto; display: block; margin: -77px 0 -93px 0;">
               </a>
               <p class="footer-brand-desc">
                 Türkiye'nin önde gelen kurumsal hosting ve sunucu hizmet sağlayıcısıyız.
@@ -390,7 +388,7 @@
                 </div>
                 <div class="footer-contact-line">
                   ${icon.mail}
-                  <span>destek@novahost.com.tr</span>
+                  <span>destek@icrohost.com.tr</span>
                 </div>
                 <div class="footer-contact-line">
                   ${icon.location}
@@ -444,7 +442,7 @@
       <!-- Footer Bottom -->
       <div class="container">
         <div class="footer-bottom">
-          <p class="footer-copy">© ${year} NovaHost Teknoloji A.Ş. Tüm hakları saklıdır.</p>
+          <p class="footer-copy">© ${year} icroHOST Teknoloji A.Ş. Tüm hakları saklıdır.</p>
           <div class="footer-legal">
             <a href="/policies.html" class="footer-link">Gizlilik</a>
             <a href="/policies.html#kvkk" class="footer-link">KVKK</a>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Domain Tescil — icroHOST</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .domain-hero {
+      background: var(--dark-900);
+      padding: calc(var(--sp-20) + var(--sp-8)) 0 var(--sp-20);
+      position: relative; overflow: hidden; text-align: center;
+    }
+    .domain-hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse 70% 60% at 50% 40%, rgba(0,102,255,0.14) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .domain-hero-inner { position:relative; z-index:1; }
+    .domain-hero h1 { font-size: clamp(2.25rem,4vw,3rem); font-weight:900; color:#fff; letter-spacing:-0.04em; margin-bottom:var(--sp-10); }
+
+    /* Search */
+    .domain-search-wrap {
+      max-width: 720px; margin: 0 auto;
+    }
+    .domain-search {
+      display: flex;
+      background: rgba(255,255,255,0.06);
+      border: 1.5px solid rgba(255,255,255,0.12);
+      border-radius: 9999px;
+      overflow: hidden;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      height: 64px;
+    }
+    .domain-search:focus-within {
+      border-color: var(--blue-500);
+      box-shadow: 0 0 0 4px rgba(0,102,255,0.2);
+    }
+    .domain-search input {
+      flex: 1;
+      background: transparent; border: none; outline: none;
+      padding: 0 2rem;
+      font-size: 1.1rem; font-weight: 500;
+      color: #fff;
+    }
+    .domain-search input::placeholder { color: var(--text-dark-muted); }
+    .domain-search button {
+      background: var(--blue-500); color: #fff;
+      padding: 0 2.5rem;
+      font-weight: 800; font-size: 1rem;
+      border-radius: 0 9999px 9999px 0;
+      transition: background 0.2s;
+    }
+    .domain-search button:hover { background: var(--blue-600); }
+
+    /* TLD cards */
+    .tld-cards {
+      display: flex; justify-content: center; gap: 1rem;
+      flex-wrap: wrap; margin-top: 2rem;
+    }
+    .tld-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 1rem;
+      padding: 1rem 1.75rem;
+      text-align:center;
+      cursor:pointer;
+      transition: all 0.2s;
+      min-width: 130px;
+    }
+    .tld-card:hover { background: rgba(0,102,255,0.14); border-color: rgba(0,102,255,0.3); transform: translateY(-3px); }
+    .tld-ext { font-size: 1.5rem; font-weight:900; color: var(--blue-400); }
+    .tld-price { font-size:0.8rem; color:var(--text-dark-secondary); margin-top:4px; font-weight:600; }
+
+    /* Table */
+    .price-table-wrap {
+      background: var(--white); border: 1px solid var(--gray-200);
+      border-radius: var(--r-2xl); overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+    .price-table { width: 100%; border-collapse: collapse; }
+    .price-table th {
+      background: var(--gray-50);
+      padding: 1rem 1.5rem;
+      text-align: left;
+      font-size: 0.7rem; font-weight:800; letter-spacing:0.1em; text-transform:uppercase;
+      color:var(--gray-400);
+      border-bottom: 1px solid var(--gray-200);
+    }
+    .price-table td {
+      padding: 1rem 1.5rem;
+      border-bottom: 1px solid var(--gray-100);
+      font-size:0.9375rem;
+    }
+    .price-table tr:last-child td { border-bottom:none; }
+    .price-table tr:hover td { background: var(--gray-50); }
+    .tld-name { font-weight:800; color:var(--gray-900); font-size:1.1rem; }
+    .price-tag { font-weight:700; color:var(--blue-500); }
+  </style>
+</head>
+<body>
+<main>
+
+  <section class="domain-hero">
+    <div class="container domain-hero-inner">
+      <span class="label-dark" style="margin-bottom:1.5rem;">500+ Domain Uzantısı</span>
+      <h1>İşletmenizin dijital kimliğini<br>bugün oluşturun</h1>
+
+      <div class="domain-search-wrap">
+        <div class="domain-search">
+          <input type="text" id="domain-q" placeholder="alanadinisorgula" autocomplete="off">
+          <button type="button">Sorgula</button>
+        </div>
+
+        <div class="tld-cards">
+          <div class="tld-card">
+            <div class="tld-ext">.com.tr</div>
+            <div class="tld-price">₺179/yıl</div>
+          </div>
+          <div class="tld-card">
+            <div class="tld-ext">.com</div>
+            <div class="tld-price">₺249/yıl</div>
+          </div>
+          <div class="tld-card">
+            <div class="tld-ext">.net</div>
+            <div class="tld-price">₺289/yıl</div>
+          </div>
+          <div class="tld-card">
+            <div class="tld-ext">.org</div>
+            <div class="tld-price">₺319/yıl</div>
+          </div>
+          <div class="tld-card">
+            <div class="tld-ext">.online</div>
+            <div class="tld-price">₺49/yıl</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Table -->
+  <section class="section">
+    <div class="container">
+      <div style="text-align:center; margin-bottom:3rem;">
+        <span class="label-text" style="margin-bottom:1rem;">Şeffaf Fiyatlandırma</span>
+        <h2 class="section-title">Tüm Uzantılar İçin Fiyatlar</h2>
+      </div>
+
+      <div class="price-table-wrap">
+        <table class="price-table">
+          <thead>
+            <tr>
+              <th>Domain Uzantısı</th>
+              <th>Kayıt (1 Yıl)</th>
+              <th>Yenileme</th>
+              <th>Transfer</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="tld-name">.com.tr</span></td>
+              <td><span class="price-tag">₺179</span></td>
+              <td>₺249</td>
+              <td>₺149</td>
+              <td><a href="register.html" class="btn btn-primary btn-sm">Sorgula</a></td>
+            </tr>
+            <tr>
+              <td><span class="tld-name">.net.tr</span></td>
+              <td><span class="price-tag">₺179</span></td>
+              <td>₺249</td>
+              <td>₺149</td>
+              <td><a href="register.html" class="btn btn-primary btn-sm">Sorgula</a></td>
+            </tr>
+            <tr>
+              <td><span class="tld-name">.com</span></td>
+              <td><span class="price-tag">₺249</span></td>
+              <td>₺319</td>
+              <td>₺219</td>
+              <td><a href="register.html" class="btn btn-primary btn-sm">Sorgula</a></td>
+            </tr>
+            <tr>
+              <td><span class="tld-name">.net</span></td>
+              <td><span class="price-tag">₺289</span></td>
+              <td>₺349</td>
+              <td>₺249</td>
+              <td><a href="register.html" class="btn btn-primary btn-sm">Sorgula</a></td>
+            </tr>
+            <tr>
+              <td><span class="tld-name">.org</span></td>
+              <td><span class="price-tag">₺319</span></td>
+              <td>₺379</td>
+              <td>₺279</td>
+              <td><a href="register.html" class="btn btn-primary btn-sm">Sorgula</a></td>
+            </tr>
+            <tr>
+              <td><span class="tld-name">.info</span></td>
+              <td><span class="price-tag">₺199</span></td>
+              <td>₺269</td>
+              <td>₺179</td>
+              <td><a href="register.html" class="btn btn-primary btn-sm">Sorgula</a></td>
+            </tr>
+            <tr>
+              <td><span class="tld-name">.online</span></td>
+              <td><span class="price-tag">₺49</span></td>
+              <td>₺399</td>
+              <td>₺49</td>
+              <td><a href="register.html" class="btn btn-primary btn-sm">Sorgula</a></td>
+            </tr>
+            <tr>
+              <td><span class="tld-name">.store</span></td>
+              <td><span class="price-tag">₺99</span></td>
+              <td>₺699</td>
+              <td>₺99</td>
+              <td><a href="register.html" class="btn btn-primary btn-sm">Sorgula</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  <section class="feature-block-wrap">
+    <div class="container">
+      <div class="feature-header">
+        <h2>Domain Yönetimi Hiç Bu Kadar Kolay Olmamıştı</h2>
+        <p>Sadece bir alan adı değil, işletmenizin dijital varlığını güçlendirecek profesyonel araçlar sunuyoruz.</p>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-img">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="DNS Yönetimi">
+        </div>
+        <div class="feature-text">
+          <h3>Gelişmiş DNS Yönetimi<br>Tüm Kontrol Sizin Elinizde</h3>
+          <p>Alan adınızın DNS kayıtlarını (A, MX, CNAME, TXT) müşteri panelimiz üzerinden <b>ücretsiz ve anlık</b> olarak yönetin. Karmaşık ayarlarla uğraşmadan, e-posta ve web yönlendirmelerinizi saniyeler içinde yapın.</p>
+          <p>Yedekli DNS sunucularımız sayesinde alan adınızın sorgulama süreleri minimuma iner ve dünya çapında hızlı erişim sağlanır.</p>
+        </div>
+      </div>
+
+      <div class="feature-row reverse">
+        <div class="feature-img">
+          <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80" alt="Domain Güvenliği">
+        </div>
+        <div class="feature-text">
+          <h3>Domain Kilidi ve Güvenlik<br>İzinsiz Transferlere Son</h3>
+          <p>Alan adınızı yetkisiz transfer girişimlerine karşı <b>tek tıkla kilitleyin</b>. WHOIS koruması ile kişisel bilgilerinizi (isim, telefon, e-posta) gizleyerek spam ve istenmeyen aramaların önüne geçin.</p>
+          <p>Süre dolumu hatırlatmalarımız ile alan adınızın süresinin bitmesine izin vermeyin, dijital markanızı her an koruma altında tutun.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-inner">
+      <h2 class="cta-title">Domain'inizi bugün güvence altına alın</h2>
+      <p class="cta-desc">Uygun fiyatlı alan adını kaçırmadan kayıt ettirin. Tüm planlarda ücretsiz DNS yönetimi dahil.</p>
+      <div class="cta-btns">
+        <a href="register.html" class="btn btn-white btn-lg">Hemen Kayıt Ol →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<script src="js/components.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
